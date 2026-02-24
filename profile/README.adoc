@@ -30,6 +30,8 @@ There are multiple options to write a Java basd MCP Server in Java, each with th
 
 * link:https://github.com/wildfly-extras/wildfly-mcp[WildFly MCP] enables using the WildFly Jakarta EEapplication server as a host of MCP servers.
 
+* link:https://openliberty.io/blog/2025/10/23/mcp-standalone-blog.html[Liberty MCP Server] is a beta Liberty feature that allows developers to expose the business logic of their applications, allowing it to be integrated into agentic AI workflows.
+
 * Anthropics https://github.com/modelcontextprotocol/java-sdk[Java MCP SDK] is based on the Reactor framework and fits well with the Spring ecosystem.
 
 * Anthropics https://github.com/modelcontextprotocol/kotlin-sdk[Kotlin MCP SDK] allows you to write a MCP server in Kotlin.
