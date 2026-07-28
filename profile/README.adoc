@@ -34,6 +34,8 @@ There are multiple options to write a Java basd MCP Server in Java, each with th
 
 * Anthropics https://github.com/modelcontextprotocol/kotlin-sdk[Kotlin MCP SDK] allows you to write a MCP server in Kotlin.
 
+* https://github.com/kpavlov/tachyon[Tachyon MCP] is a Java and Kotlin SDK for MCP. It runs on https://netty.io/[Netty] and does not require any additional frameworks. It supports MCP specifications v2025-11-25 and v2026-07-28 over Streamable HTTP.
+
 If you want to add your implementation to the list, please https://github.com/mcp-java/mcp-java.github.io/edit/main/.github/profile/README.adoc[edit this file] and submit a PR to add it to the list.
 
 
